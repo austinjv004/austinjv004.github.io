@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Austin Vera | Aerospace Engineer · Fluid Dynamics & CFD</title>
+<meta name="description" content="Aerospace engineering portfolio of Austin Vera: fluid dynamics, CFD, aerodynamics, and defense systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <div class="brand">AV<span class="dot">.</span></div>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Coursework</a>
+      <a href="#experience">Experience</a>
+      <a href="#life">Off the Clock</a>
+      <a href="#contact">Contact</a>
+      <a href="assets/AustinVera_Resume_2026.pdf">Résumé</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" style="border-bottom:none;">
+  <div class="hero-watermark" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <div class="eyebrow">Aerospace Engineer</div>
+      <h1>Austin <span class="grad">Vera</span></h1>
+      <p class="lead">
+        Aerospace Engineering B.S. graduate and incoming M.S. candidate specializing in fluid dynamics
+        and hypersonics. Interested in working with computational solvers for high-speed
+        vehicles to advance vehicle design, aerothermodynamic prediction, and national defense capabilities.
+      </p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">View Projects →</a>
+        <a class="btn ghost" href="assets/AustinVera_Resume_2026.pdf">Download Résumé</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/austin-vera-default/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <!-- Swap the src below for your headshot, e.g. assets/img/austin.jpg -->
+      <div class="photo-frame">
+        <img src="assets/img/austin.jpg" alt="Austin Vera"
+             onerror="this.style.display='none';this.parentNode.classList.add('photo-empty');">
+        <div class="photo-fallback">
+          <span class="ph-mark">AV</span>
+          <span class="ph-note">add headshot →<br>assets/img/austin.jpg</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="hero-meta">
+      <span><b>B.S. Aerospace</b> · CU Boulder · May 2026</span>
+      <span><b>Major GPA</b> 3.6</span>
+      <span><b>Based in</b> Santa Cruz, CA</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ABOUT ===================== -->
+<section id="about">
+  <div class="wrap">
+    <div class="section-head"><span class="idx">00</span><h2>About</h2></div>
+    <div class="about-grid">
+      <div class="about-main">
+        <p>
+          I recently finished my B.S. in Aerospace Engineering at CU Boulder and am continuing into a
+          Master's with a focus in fluid dynamics.
+        </p>
+        <p>
+          Alongside the coursework and research, I've had hands-on roles across the field: signal
+          processing at HawkEye 360 and software integration/payload design at Black Swift Technologies.
+          I've also taken on a number of fluids-focused projects, such as CFD airfoil analysis, atmospheric vortex modeling, and an implementation of the Method of Characteristics for nozzle flow.
+        </p>
+      </div>
+      <aside class="about-side">
+        <h4>At a glance</h4>
+        <ul>
+          <li><span>Degree</span> B.S. Aerospace Eng.</li>
+          <li><span>School</span> CU Boulder</li>
+          <li><span>Grad</span> May 2026</li>
+          <li><span>Next</span> Incoming M.S. Aerospace, Fluids · Fall 2027</li>
+          <li><span>Major GPA</span> 3.6</li>
+          <li><span>Core</span> Aerodynamics, Thermodynamics, Numerical Analysis, CFD</li>
+          <li><span>Stack</span> MATLAB, Python, C++, ANSYS</li>
+          <li><span>Also</span> California EMT · Lifeguard Manager</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROJECTS ===================== -->
+<section id="projects">
+  <div class="wrap">
+    <div class="section-head"><span class="idx">01</span><h2>Selected Projects</h2></div>
+    <p class="section-sub">
+      Work spanning my senior capstone, club engineering, coursework, and independent side projects. My most
+      recent effort is working through Moukalled, Mangani, and Darwish's <em>The Finite Volume Method in
+      Computational Fluid Dynamics</em> and using it to build a CFD solver from scratch, to understand the
+      method from the ground up.
+    </p>
+
+    <div class="grid">
+
+      <!-- CFD -->
+      <article class="card">
+        <div class="tag">CFD · Validation</div>
+        <h3><a href="assets/docs/Fluids_Project_1.pdf" target="_blank" rel="noopener">3D CFD Analysis: NACA 63-3-418 Airfoil</a></h3>
+        <p>Full 3D ANSYS Fluent simulation of a NACA airfoil, validated within 5% of NACA wind-tunnel data
+           across angles of attack and solver configurations.</p>
+        <div class="chips">
+          <span class="chip">ANSYS Fluent</span><span class="chip">Validation</span><span class="chip">Aerodynamics</span>
+        </div>
+        <a class="arrow" href="assets/docs/Fluids_Project_1.pdf" target="_blank" rel="noopener">Read full report (PDF) →</a>
+      </article>
+
+      <!-- TORNADO -->
+      <article class="card">
+        <div class="tag">Numerical Modeling</div>
+        <h3><a href="assets/docs/Tornado_Vorticity_Report.pdf" target="_blank" rel="noopener">Tornado Vortex &amp; Lagrangian Drifter Simulation</a></h3>
+        <p>Single-cell tornado vortex model (Baker &amp; Sterling, 2017) with a Lagrangian drifter dynamics model,
+           plus optimization of release positions for stable inflow entrainment.</p>
+        <div class="chips">
+          <span class="chip">MATLAB</span><span class="chip">Optimization</span><span class="chip">Flow Fields</span>
+        </div>
+        <a class="arrow" href="assets/docs/Tornado_Vorticity_Report.pdf" target="_blank" rel="noopener">Read full report (PDF) →</a>
+      </article>
+
+      <!-- SENIOR PROJECT -->
+      <article class="card">
+        <div class="tag">Senior Capstone · ASEN 4028</div>
+        <h3><a href="assets/docs/SP_Undead_Reckoning.pdf" target="_blank" rel="noopener">GNSS-Denied Navigation: "Undead Reckoning"</a></h3>
+        <p>Senior capstone building a drone from scratch capable of navigating without GPS.
+           My work covered the navigation sensors subsystem, documented in Volume II of the final report.</p>
+        <div class="chips">
+          <span class="chip">GNSS-Denied Nav</span><span class="chip">Sensors</span><span class="chip">Systems Eng</span>
+        </div>
+        <a class="arrow" href="assets/docs/SP_Undead_Reckoning.pdf" target="_blank" rel="noopener">Read report (PDF) →</a>
+      </article>
+
+      <!-- USLI -->
+      <article class="card">
+        <div class="tag">Flight Vehicles · Avionics</div>
+        <h3><a href="assets/docs/USLI_2024_CDR_Report.pdf" target="_blank" rel="noopener">USLI: L-Class Rocket &amp; Drone Deployment</a></h3>
+        <p>L-class rocket that deploys and autonomously lands an 11.5-lb quadcopter from 5,000 ft.
+           Built a MATLAB trajectory model predicting apogee within 8 ft of flight.</p>
+        <div class="chips">
+          <span class="chip">MATLAB</span><span class="chip">Trajectory</span><span class="chip">Avionics</span>
+        </div>
+        <a class="arrow" href="assets/docs/USLI_2024_CDR_Report.pdf" target="_blank" rel="noopener">Read CDR report (PDF) →</a>
+      </article>
+
+      <!-- DEFENSE -->
+      <article class="card">
+        <div class="tag">Defense · ML / DSP</div>
+        <h3><a href="https://vimeo.com/941710203/c4c2b48481?share=copy&amp;turnstile=1.Z9G5hYpknfTPUrvK7QjwIpiCkQhm08Qj8UtQ-raqhB_FYA_8VSI8HrsgLh8xYONbyTEnKI8LpsQCVCcca0LWfQBQiHc0i3KRzVDfit7f82ZwWKHnuKvsusrf1xpHBK42AE9PcplQvOm6UZePCR6hs-q6SGoV4SfrJPT0Rwd98BxyRe86Gx2BUB5CSBmac2YnHlgC_RFq7hrg5vSPlj3Q8ETEJ63M3uiqXTthTuDGPEOCqtcSTIzY5rw9YnbK8no_AZNz8RHs7KKjJ8bkh1MiDL5HsKWunEO2N7fnTbohW9CLd2Fe3BD0Z-kS--sD3QQVjEAOx_fKWvlXiXBjD-i_dyXiWZRUI5oCVhI0XGx1xc-WqGID7qaE8kdmznLq5QEGabMnbiV9g6R3Fks2PmUtU_eIeR16VbAETomdH2TFggGohWf46GdGSa3a8Pogka5u03QeC30x2VB6dXO76RmZc4ZucoxZbni5yBdqMmIUFAMNaswBYd1VooZYL_avthNQ-5Ebw-qE1GZHXflzDwxVSBqLGiFQzYsXtCCH9vphh0vHojOPSa65R1I25EBK9InuFUZjaxnjskTw0_h5pmNW0R_HD1O1sf_Qfxtf87dpZMmJpvC_Wd56-sQAIbgtNMoXMS9SrMiW6toMg1m7yaylKAtMoxkWnq1Vi8LPZ1O6xto._waE9beb6CzVomxrBwDn_Q.a061c3294f256921d653292c133976097023b15704881e29e9639a74145303d9" target="_blank" rel="noopener">Designing for Defense: Drone Signal Classification System</a></h3>
+        <p>Worked on a cross-functional team building an ML system that identifies novel drone RF signals at 80%
+           confidence, with a synthetic RF dataset for training. Pitched to DoD stakeholders.</p>
+        <div class="chips">
+          <span class="chip">MATLAB</span><span class="chip">Machine Learning</span><span class="chip">RF / DSP</span>
+        </div>
+        <a class="arrow" href="https://vimeo.com/941710203/c4c2b48481?share=copy&amp;turnstile=1.Z9G5hYpknfTPUrvK7QjwIpiCkQhm08Qj8UtQ-raqhB_FYA_8VSI8HrsgLh8xYONbyTEnKI8LpsQCVCcca0LWfQBQiHc0i3KRzVDfit7f82ZwWKHnuKvsusrf1xpHBK42AE9PcplQvOm6UZePCR6hs-q6SGoV4SfrJPT0Rwd98BxyRe86Gx2BUB5CSBmac2YnHlgC_RFq7hrg5vSPlj3Q8ETEJ63M3uiqXTthTuDGPEOCqtcSTIzY5rw9YnbK8no_AZNz8RHs7KKjJ8bkh1MiDL5HsKWunEO2N7fnTbohW9CLd2Fe3BD0Z-kS--sD3QQVjEAOx_fKWvlXiXBjD-i_dyXiWZRUI5oCVhI0XGx1xc-WqGID7qaE8kdmznLq5QEGabMnbiV9g6R3Fks2PmUtU_eIeR16VbAETomdH2TFggGohWf46GdGSa3a8Pogka5u03QeC30x2VB6dXO76RmZc4ZucoxZbni5yBdqMmIUFAMNaswBYd1VooZYL_avthNQ-5Ebw-qE1GZHXflzDwxVSBqLGiFQzYsXtCCH9vphh0vHojOPSa65R1I25EBK9InuFUZjaxnjskTw0_h5pmNW0R_HD1O1sf_Qfxtf87dpZMmJpvC_Wd56-sQAIbgtNMoXMS9SrMiW6toMg1m7yaylKAtMoxkWnq1Vi8LPZ1O6xto._waE9beb6CzVomxrBwDn_Q.a061c3294f256921d653292c133976097023b15704881e29e9639a74145303d9" target="_blank" rel="noopener">Watch project video →</a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SKILLS ===================== -->
+<section id="skills">
+  <div class="wrap">
+    <div class="section-head"><span class="idx">02</span><h2>Relevant Coursework</h2></div>
+    <div class="skills" style="grid-template-columns: 1fr; max-width: 520px;">
+      <div class="skill-col">
+        <h4>Fluids, Aero &amp; Propulsion</h4>
+        <ul>
+          <li>ASEN 5051 · Fundamentals of Fluid Dynamics</li>
+          <li>ASEN 5151 · Fundamentals of Gas Dynamics</li>
+          <li>ASEN 3711 · Aerodynamics</li>
+          <li>ASEN 3713 · Thermodynamics &amp; Heat Transfer</li>
+          <li>ASEN 4013 · Foundations of Propulsion</li>
+          <li>ASEN 2702 · Thermodynamics &amp; Aerodynamics</li>
+          <li>AIAA · Hypersonic Aerothermodynamics (Continuing Ed.)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== EXPERIENCE ===================== -->
+<section id="experience">
+  <div class="wrap">
+    <div class="section-head"><span class="idx">03</span><h2>Experience</h2></div>
+    <div class="timeline">
+      <div class="tl-item">
+        <span class="when">Aug 2025 – May 2026</span>
+        <div><span class="role">Teaching Assistant: Electronics &amp; Communications</span> · <span class="org">CU Boulder</span></div>
+        <p>Mentor students through circuit debugging and testing; grade lab reports for clarity and technical rigor.</p>
+      </div>
+      <div class="tl-item">
+        <span class="when">Jun 2025 – Dec 2025</span>
+        <div><span class="role">RF Algorithms &amp; Processing Intern</span> · <span class="org">HawkEye 360</span></div>
+        <p>Designed a Python signal-processing pipeline for passive detection and tracking of low-power targets from space;
+           Fourier analysis, adaptive thresholding, and deinterleaving.</p>
+      </div>
+      <div class="tl-item">
+        <span class="when">Jan 2025 – May 2025</span>
+        <div><span class="role">Aircraft Engineering Intern</span> · <span class="org">Black Swift Technologies</span></div>
+        <p>Built a multi-sensor atmospheric measurement system and developed all of its flight software,
+           integrating the separate per-sensor programs into a single unified C++ system. Flight-test
+           calibration reached 94% measurement accuracy.</p>
+      </div>
+      <div class="tl-item">
+        <span class="when">Aug 2024 – Dec 2024</span>
+        <div><span class="role">Radar Signal Processing Research Assistant</span> · <span class="org">HI SNR Lab, CU Boulder</span></div>
+        <p>Developed MATLAB radar signal-processing and CNN-based edge-detection workflows to model glacier layers from
+           real radar data in support of Arctic climate research.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== OFF THE CLOCK ===================== -->
+<section id="life">
+  <div class="wrap">
+    <div class="section-head"><span class="idx">04</span><h2>Off the Clock</h2></div>
+    <p class="life-intro">
+    I enjoy spending my time outdoors, especially surfing, snowboarding, and working on my Jeep. I'm currently working as a Beach Lifeguard II, where I support daily beach operations and help ensure the safety of beachgoers.
+    </p>
+    <div class="life-grid">
+
+      <div class="life-card">
+        <div class="life-frame">
+          <img src="assets/img/lifeguard.jpg" alt="Austin lifeguarding in Santa Cruz"
+               onerror="this.style.display='none';this.parentNode.classList.add('life-empty');">
+          <div class="life-fallback">
+            <span class="lf-icon">🌊</span>
+            <span class="lf-note">add photo →<br>assets/img/lifeguard.jpg</span>
+          </div>
+        </div>
+        <div class="life-cap"><b>Lifeguarding</b> · Santa Cruz, CA</div>
+      </div>
+
+      <div class="life-card">
+        <div class="life-frame">
+          <img src="assets/img/snowboard.jpg" alt="Austin snowboarding"
+               onerror="this.style.display='none';this.parentNode.classList.add('life-empty');">
+          <div class="life-fallback">
+            <span class="lf-icon">🏂</span>
+            <span class="lf-note">add photo →<br>assets/img/snowboard.jpg</span>
+          </div>
+        </div>
+        <div class="life-cap"><b>Snowboarding</b></div>
+      </div>
+
+    </div>
+
+    <div class="life-wide">
+      <div class="life-card">
+        <div class="life-frame">
+          <img src="assets/img/jeep.jpg" alt="Austin's Jeep CJ with surfboards"
+               onerror="this.style.display='none';this.parentNode.classList.add('life-empty');">
+          <div class="life-fallback">
+            <span class="lf-icon">🚙</span>
+            <span class="lf-note">add photo →<br>assets/img/jeep.jpg</span>
+          </div>
+        </div>
+        <div class="life-cap"><b>The Jeep</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section id="contact" style="border-bottom:none;">
+  <div class="wrap">
+    <div class="contact-box">
+      <h2>Get in touch</h2>
+      <div class="cta" style="justify-content:center;">
+        <a class="btn primary" href="mailto:austinjv004@gmail.com">austinjv004@gmail.com</a>
+        <a class="btn ghost" href="tel:+17025285573">702-528-5573</a>
+        <a class="btn ghost" href="assets/AustinVera_Resume_2026.pdf">Résumé (PDF)</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 Austin Vera</div>
+</footer>
+
+</body>
+</html>
